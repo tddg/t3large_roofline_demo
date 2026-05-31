@@ -1,0 +1,13 @@
+[project]
+name = "roofline-demo"
+version = "0.1.0"
+description = "NumPy benchmark demo for the Roofline Model"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "numba>=0.61",
+    "numpy>=1.26",
+]
+
+[tool.uv]
+package = false
